@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;basicweb.DynamicDropdown&apos; to &apos;AutoComplete_Dropdown&apos;&#x0D;&#x0A;- Original project: &apos;SeleniumWDTutorial&apos;&#x0D;&#x0A;- Original element: &apos;basicweb.DynamicDropdown&apos;&#x0D;&#x0A;- Renamed element: &apos;basicweb.AutoComplete_Dropdown&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;DynamicDropdown&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;basicweb{DynamicDropdown.java[DynamicDropdown" matchStrategy="1" name="AutoComplete_Dropdown" qualified="false" references="true" similarDeclarations="false" stamp="1706460348677" textual="false" version="1.0"/>
+</session>

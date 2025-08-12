@@ -1,0 +1,10 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="Regression testing">
+	<test name="Application testing">
+		<classes>
+			<class name="TestPackage.BeforeClassAnnotation"></class>
+			<class name="TestPackage.TestClassTestNgclass"></class>
+		</classes>
+	</test>
+</suite>

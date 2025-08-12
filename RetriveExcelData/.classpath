@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/JavaSE-18">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="src" path="src"/>
+	<classpathentry kind="lib" path="C:/Users/dell/Downloads/sqlite-jdbc-3.8.11 (1).jar"/>
+	<classpathentry kind="lib" path="C:/Users/dell/Downloads/sqlite-jdbc-3.8.11.jar"/>
+	<classpathentry kind="lib" path="C:/Users/dell/Downloads/freemarker-2.3.23.jar"/>
+	<classpathentry kind="lib" path="C:/Users/dell/Downloads/extentreports-2.40.1.jar"/>
+	<classpathentry kind="lib" path="C:/Users/dell/Downloads/jsoup-1.8.3.jar"/>
+	<classpathentry kind="lib" path="C:/Users/dell/llibs/poi-bin-5.2.3/poi-5.2.3.jar"/>
+	<classpathentry kind="lib" path="C:/Users/dell/llibs/poi-bin-5.2.3/poi-examples-5.2.3.jar"/>
+	<classpathentry kind="lib" path="C:/Users/dell/llibs/poi-bin-5.2.3/poi-excelant-5.2.3.jar"/>
+	<classpathentry kind="lib" path="C:/Users/dell/llibs/poi-bin-5.2.3/poi-javadoc-5.2.3.jar"/>
+	<classpathentry kind="lib" path="C:/Users/dell/llibs/poi-bin-5.2.3/poi-ooxml-5.2.3.jar"/>
+	<classpathentry kind="lib" path="C:/Users/dell/llibs/poi-bin-5.2.3/poi-ooxml-full-5.2.3.jar"/>
+	<classpathentry kind="lib" path="C:/Users/dell/llibs/poi-bin-5.2.3/poi-ooxml-lite-5.2.3.jar"/>
+	<classpathentry kind="lib" path="C:/Users/dell/llibs/poi-bin-5.2.3/poi-scratchpad-5.2.3.jar"/>
+	<classpathentry kind="output" path="bin"/>
+</classpath>

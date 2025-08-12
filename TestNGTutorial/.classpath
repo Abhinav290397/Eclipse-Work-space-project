@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/JavaSE-18">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="src" path="src"/>
+	<classpathentry kind="lib" path="C:/Users/dell/LIBS/libs/TestNG_Folder/ant-1.10.12.jar"/>
+	<classpathentry kind="lib" path="C:/Users/dell/LIBS/libs/TestNG_Folder/guice-5.1.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/dell/LIBS/libs/TestNG_Folder/jcommander-1.82.jar"/>
+	<classpathentry kind="lib" path="C:/Users/dell/LIBS/libs/TestNG_Folder/junit-4.13.2.jar"/>
+	<classpathentry kind="lib" path="C:/Users/dell/LIBS/libs/TestNG_Folder/slf4j-api-1.7.36.jar"/>
+	<classpathentry kind="lib" path="C:/Users/dell/LIBS/libs/TestNG_Folder/snakeyaml-2.2-javadoc.jar"/>
+	<classpathentry kind="lib" path="C:/Users/dell/LIBS/libs/TestNG_Folder/testng-7.9.0.jar"/>
+	<classpathentry kind="output" path="bin"/>
+</classpath>

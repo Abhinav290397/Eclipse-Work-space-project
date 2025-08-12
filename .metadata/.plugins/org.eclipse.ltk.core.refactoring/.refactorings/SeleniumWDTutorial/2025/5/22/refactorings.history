@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename package &apos;switchTo&apos; to &apos;switchTo_different_Window&apos;&#x0D;&#x0A;- Original project: &apos;SeleniumWDTutorial&apos;&#x0D;&#x0A;- Original element: &apos;SeleniumWDTutorial/src/switchTo&apos;&#x0D;&#x0A;- Renamed element: &apos;SeleniumWDTutorial/src/switchTo_different_Window&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename package &apos;switchTo&apos;" flags="589830" hierarchical="false" id="org.eclipse.jdt.ui.rename.package" input="/src&lt;switchTo" name="switchTo_different_Window" qualified="false" references="true" stamp="1748631052704" textual="false" version="1.0"/>
+</session>

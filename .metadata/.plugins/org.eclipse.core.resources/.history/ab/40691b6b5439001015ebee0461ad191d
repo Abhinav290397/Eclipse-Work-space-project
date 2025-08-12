@@ -1,0 +1,46 @@
+package switchTo;
+
+import static org.junit.Assert.*;
+
+import java.time.Duration;
+
+import org.junit.After;
+import org.junit.Before;
+import org.junit.Test;
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class switchWindow {
+	WebDriver driver;
+	String baseURL;
+
+	@Before
+	public void setUp() throws Exception {
+		driver = new ChromeDriver();
+		baseURL = "https://www.letskodeit.com/practice";
+		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(8));
+		driver.manage().window().maximize();
+
+	}
+
+	@After
+	public void tearDown() throws Exception {
+		Thread.sleep(5000);
+		driver.quit();
+
+	}
+
+	@Test
+	public void test() throws Exception {
+		driver.get(baseURL);
+		WebElement windowOpen = driver.findElement(By.id("openwindow"));
+		windowOpen.click();
+		WebElement searchBox = driver.findElement(By.xpath("//input[@class='form-control find-input dynamic-text']"));
+		Thread.sleep(10000);
+		//searchBox.click();
+		searchBox.sendKeys("Python");
+	}
+
+}
